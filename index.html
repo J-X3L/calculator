@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Calculator</title>
+</head>
+<body>
+    <div class="container">
+        <div class="output">
+            <input name="input" id="display" readonly>
+        </div>
+        <div class="grid">
+            <!--1st Row-->
+            <button onclick="clearDisplay()" id="gr">AC</button>
+            <button onclick="appendToDisplay('**')" id="gr">^</button>
+            <button onclick="appendToDisplay('%')" id="gr">%</button>
+            <button onclick="appendToDisplay('/')" id="or">/</button>
+            <!--2nd Row-->
+            <button onclick="appendToDisplay('7')" id="bl">7</button>
+            <button onclick="appendToDisplay('8')" id="bl">8</button>
+            <button onclick="appendToDisplay('9')" id="bl">9</button>
+            <button onclick="appendToDisplay('*')" id="or">x</button>
+            <!--3rd Row-->
+            <button onclick="appendToDisplay('4')" id="bl">4</button>
+            <button onclick="appendToDisplay('5')" id="bl">5</button>
+            <button onclick="appendToDisplay('6')" id="bl">6</button>
+            <button onclick="appendToDisplay('-')" id="or">-</button>
+            <!--4th Row-->
+            <button onclick="appendToDisplay('1')" id="bl">1</button>
+            <button onclick="appendToDisplay('2')" id="bl">2</button>
+            <button onclick="appendToDisplay('3')" id="bl">3</button>
+            <button onclick="appendToDisplay('+')" id="or">+</button>
+            <!--5th Row-->
+            <button onclick="appendToDisplay('0')" class="long">0</button>
+            <button onclick="appendToDisplay('.')" id="bl">.</button> 
+            <button onclick="calculate()" id="or">=</button>
+        </div>
+    </div>
+</body>
+</html>
